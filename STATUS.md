@@ -236,7 +236,7 @@ The comparison therefore has to be repeated as the program develops. In a later 
 
 **What is verified.** For all parameters in the box, the residual of the profile is bounded, and so is the effect of replacing the profile by the second model. For each of the 48 adjoint fields there are bounds for its norm, for its defect in a dual norm (how far it is from solving the adjoint equation) and for its quadratic term.
 
-**Done.** The computations are divided into portions. A small part of the portions has been computed.
+**Done.** The computations are divided into portions. About half of the portions have been computed; most of the largest ones are still to come.
 
 **Remaining.** The other portions, their collection, and the tests of all conditions.
 
