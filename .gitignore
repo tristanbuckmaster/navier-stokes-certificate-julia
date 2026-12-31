@@ -1,0 +1,27 @@
+# Julia
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+LocalPreferences.toml
+deps/build.log
+deps/deps.jl
+docs/build/
+docs/site/
+
+# Lean
+.lake/
+
+# Python
+__pycache__/
+*.pyc
+
+# Data of the certificate and output of runs
+/data/
+/out/
+
+# System and editor files
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/
