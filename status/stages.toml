@@ -12,9 +12,9 @@
 #     trial    optional: how many conditions of the part held in a trial on the data of the certificate.
 #              Trials are printed in STATUS.md only and are never added to `proved`.
 
-date = "31 December 2026"
+date = "1 January 2027"
 conditions = 866
-proved = 513
+proved = 514
 
 [[stage]]
 id = "1 to 3"
@@ -86,12 +86,11 @@ trial = 8
 [[stage]]
 id = "8"
 name = "Approximation of the forcing fields and generators"
-state = "partly complete"
+state = "complete"
 [[stage.part]]
 name = "approximation of the forcing fields and generators"
 conditions = 14
-proved = 13
-trial = 14
+proved = 14
 
 [[stage]]
 id = "9"

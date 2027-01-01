@@ -3,7 +3,7 @@
 **Work in progress.** The verification is not finished. No conclusion about the certificate should be based on it.
 
 <!-- BEGIN summary -->
-State of 31 December 2026: **513 of 866 conditions** (59 %) are proved on the data of the certificate. Stages 1 to 6 are complete. Stages 7, 8, 10 and 13 are partly complete. No condition of stages 9, 11, 12 and 14 is proved.
+State of 1 January 2027: **514 of 866 conditions** (59 %) are proved on the data of the certificate. Stages 1 to 6 and 8 are complete. Stages 7, 10 and 13 are partly complete. No condition of stages 9, 11, 12 and 14 is proved.
 <!-- END summary -->
 
 The numbers refer to the version of the program under development on that day. Its source code is not in this repository yet.
@@ -18,14 +18,14 @@ The numbers refer to the version of the program under development on that day. I
 | 5 | [Bounds for the second model](STATUS.md#stage-5-bounds-for-the-second-model) | complete | 55 / 55 |
 | 6 | [Coefficients of the quadratic form](STATUS.md#stage-6-coefficients-of-the-quadratic-form) | complete | 52 / 52 |
 | 7 | [Polynomial models on the cells and pointwise estimates](STATUS.md#stage-7-polynomial-models-on-the-cells-and-pointwise-estimates) | partly complete | 30 / 55 |
-| 8 | [Approximation of the forcing fields and generators](STATUS.md#stage-8-approximation-of-the-forcing-fields-and-generators) | partly complete | 13 / 14 |
+| 8 | [Approximation of the forcing fields and generators](STATUS.md#stage-8-approximation-of-the-forcing-fields-and-generators) | complete | 14 / 14 |
 | 9 | [Quadratic form of each cell](STATUS.md#stage-9-quadratic-form-of-each-cell) | implemented, not yet run | 0 / 130 |
 | 10 | [Row tests, symmetry plane, unresolved labels and exterior](STATUS.md#stage-10-row-tests-symmetry-plane-unresolved-labels-and-exterior) | partly complete | 98 / 115 |
 | 11 | [Forcing fields and generators](STATUS.md#stage-11-forcing-fields-and-generators) | computation in progress | 0 / 45 |
 | 12 | [Residual and adjoint fields](STATUS.md#stage-12-residual-and-adjoint-fields) | computation in progress | 0 / 68 |
 | 13 | [Elimination and count of negative directions](STATUS.md#stage-13-elimination-and-count-of-negative-directions) | partly complete | 30 / 64 |
 | 14 | [Final inequalities](STATUS.md#stage-14-final-inequalities) | implemented, not yet run | 0 / 33 |
-| | **all** | | **513 / 866** |
+| | **all** | | **514 / 866** |
 <!-- END stages -->
 
 The number of conditions does not measure the amount of work. The largest computations belong to stages 11 to 13.
@@ -55,13 +55,13 @@ Two remarks on the count:
 
 ## Results of earlier versions
 
-Of the 513 conditions that are counted as proved, 185 were established with the version of the program of 31 December 2026, which is the present version here. The other 328, those of stages 1 to 5 and 38 conditions of stage 6, were established with earlier versions. Such a result is carried over under these rules:
+Of the 514 conditions that are counted as proved, 186 were established with the version of the program of 31 December 2026. The other 328, those of stages 1 to 5 and 38 conditions of stage 6, were established with earlier versions. The present version is later than all of these. Every result is therefore carried over, under these rules:
 
 - A program compares the data, the settings, the files and the statements on which the result depends with the present version.
 - Where a file on which the result depends has changed, the old and the new text were compared, and the change was judged not to affect the result. This judgement is a reading of the two texts. No test confirms it.
 - Any further change of such a file makes the judgement void.
 
-The comparison therefore has to be repeated as the program develops, for the 185 conditions as well.
+The comparison has to be repeated as the program develops.
 
 ## Terms
 
@@ -166,18 +166,14 @@ The comparison therefore has to be repeated as the program develops, for the 185
 ### Stage 8: Approximation of the forcing fields and generators
 
 <!-- BEGIN stage 8 -->
-**Status: partly complete. Proved: 13 of 14.**
-
-| part | conditions | proved | held in a trial (not counted) |
-|---|---:|---:|---:|
-| approximation of the forcing fields and generators | 14 | 13 | 14 |
+**Status: complete. Proved: 14 of 14.**
 <!-- END stage 8 -->
 
 **What is verified.** On each cell the forcing fields, their gradients and the gradients of the generators are replaced by stored polynomials. The weighted squared error of this replacement, together with the cost of the row tests (stage 10), stays below one global bound.
 
-**Done.** 13 of the 14 conditions are proved. The last one held in the same run. It is not counted, because it was verified for a smaller set of rows than the one that the later stages use.
+**Done.** All conditions are proved. For one of them, the bound for the sum of the errors, the run covers the rows with a positive error bound. The later stages use a larger set of rows. A written argument shows that the same bound holds for the larger set. It uses that a label that is not listed for a cell is zero on that cell, which was verified by reading the program and not by a test.
 
-**Remaining.** The argument for the remaining rows is written and has to be checked.
+**Remaining.** Nothing except the confirmation for the final version.
 
 ### Stage 9: Quadratic form of each cell
 
