@@ -14,7 +14,7 @@
 
 date = "1 January 2027"
 conditions = 866
-proved = 601
+proved = 626
 
 [[stage]]
 id = "1 to 3"
@@ -150,7 +150,7 @@ proved = 42
 [[stage.part]]
 name = "residual of the profile"
 conditions = 26
-proved = 0
+proved = 25
 
 [[stage]]
 id = "13"

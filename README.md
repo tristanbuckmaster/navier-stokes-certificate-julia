@@ -3,7 +3,7 @@
 > **Work in progress.** This repository does not yet verify the certificate, and no conclusion should be based on it.
 >
 > <!-- BEGIN summary -->
-> State of 1 January 2027: **601 of 866 conditions** (69 %) are proved on the data of the certificate. Stages 1 to 6, 8 and 11 are complete. Stages 7, 10, 12 and 13 are partly complete. No condition of stages 9 and 14 is proved.
+> State of 1 January 2027: **626 of 866 conditions** (72 %) are proved on the data of the certificate. Stages 1 to 6, 8 and 11 are complete. Stages 7, 10, 12 and 13 are partly complete. No condition of stages 9 and 14 is proved.
 > <!-- END summary -->
 >
 > The source code is not in the repository yet. It will be added when it is ready. Until then the repository contains only these pages, and the results reported here cannot be reproduced from it.
@@ -26,10 +26,10 @@ The verification is divided into 14 stages. Together they have to prove a fixed 
 | 9 | [Quadratic form of each cell](STATUS.md#stage-9-quadratic-form-of-each-cell) | implemented, not yet run | 0 / 130 |
 | 10 | [Row tests, symmetry plane, unresolved labels and exterior](STATUS.md#stage-10-row-tests-symmetry-plane-unresolved-labels-and-exterior) | partly complete | 98 / 115 |
 | 11 | [Forcing fields and generators](STATUS.md#stage-11-forcing-fields-and-generators) | complete | 45 / 45 |
-| 12 | [Residual and adjoint fields](STATUS.md#stage-12-residual-and-adjoint-fields) | partly complete | 42 / 68 |
+| 12 | [Residual and adjoint fields](STATUS.md#stage-12-residual-and-adjoint-fields) | partly complete | 67 / 68 |
 | 13 | [Elimination and count of negative directions](STATUS.md#stage-13-elimination-and-count-of-negative-directions) | partly complete | 30 / 64 |
 | 14 | [Final inequalities](STATUS.md#stage-14-final-inequalities) | implemented, not yet run | 0 / 33 |
-| | **all** | | **601 / 866** |
+| | **all** | | **626 / 866** |
 <!-- END stages -->
 
 - **Proved / total** counts conditions. A condition is counted as proved only if it is established for the data of the certificate by a run that counts, as defined in [STATUS.md](STATUS.md#when-a-condition-counts-as-proved). The conditions counted so far were established with earlier versions of the program and carried over. This rests in part on a comparison of the earlier with the present program text, which no test confirms ([details](STATUS.md#results-of-earlier-versions)).
