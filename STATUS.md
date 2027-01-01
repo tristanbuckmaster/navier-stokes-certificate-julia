@@ -3,7 +3,7 @@
 **Work in progress.** The verification is not finished. No conclusion about the certificate should be based on it.
 
 <!-- BEGIN summary -->
-State of 1 January 2027: **514 of 866 conditions** (59 %) are proved on the data of the certificate. Stages 1 to 6 and 8 are complete. Stages 7, 10 and 13 are partly complete. No condition of stages 9, 11, 12 and 14 is proved.
+State of 1 January 2027: **556 of 866 conditions** (64 %) are proved on the data of the certificate. Stages 1 to 6 and 8 are complete. Stages 7, 10, 12 and 13 are partly complete. No condition of stages 9, 11 and 14 is proved.
 <!-- END summary -->
 
 The numbers refer to the version of the program under development on that day. Its source code is not in this repository yet.
@@ -22,10 +22,10 @@ The numbers refer to the version of the program under development on that day. I
 | 9 | [Quadratic form of each cell](STATUS.md#stage-9-quadratic-form-of-each-cell) | implemented, not yet run | 0 / 130 |
 | 10 | [Row tests, symmetry plane, unresolved labels and exterior](STATUS.md#stage-10-row-tests-symmetry-plane-unresolved-labels-and-exterior) | partly complete | 98 / 115 |
 | 11 | [Forcing fields and generators](STATUS.md#stage-11-forcing-fields-and-generators) | computation in progress | 0 / 45 |
-| 12 | [Residual and adjoint fields](STATUS.md#stage-12-residual-and-adjoint-fields) | computation in progress | 0 / 68 |
+| 12 | [Residual and adjoint fields](STATUS.md#stage-12-residual-and-adjoint-fields) | partly complete | 42 / 68 |
 | 13 | [Elimination and count of negative directions](STATUS.md#stage-13-elimination-and-count-of-negative-directions) | partly complete | 30 / 64 |
 | 14 | [Final inequalities](STATUS.md#stage-14-final-inequalities) | implemented, not yet run | 0 / 33 |
-| | **all** | | **514 / 866** |
+| | **all** | | **556 / 866** |
 <!-- END stages -->
 
 The number of conditions does not measure the amount of work. The largest computations belong to stages 11 to 13.
@@ -51,11 +51,11 @@ A **trial** is a run on the data of the certificate that was made with an earlie
 Two remarks on the count:
 
 - Some conditions hold by the way in which the program defines its objects. For these the proof is a written argument, not a numerical test.
-- Some conditions are proved for quantities that the program defines itself, for example the constants of stage 7. That the later stages use the same quantities is verified separately and is not yet shown. The verdict requires it.
+- Some conditions are proved for quantities that the program defines itself, for example the constants of stage 7 and the bounds for the adjoint fields in stage 12. That the later stages use the same quantities is verified separately and is not yet shown. The verdict requires it.
 
 ## Results of earlier versions
 
-Of the 514 conditions that are counted as proved, 186 were established with the version of the program of 31 December 2026. The other 328, those of stages 1 to 5 and 38 conditions of stage 6, were established with earlier versions. The present version is later than all of these. Every result is therefore carried over, under these rules:
+Of the 556 conditions that are counted as proved, 42 were established with a version of the program of 1 January 2027 and 186 with the version of 31 December 2026. The other 328, those of stages 1 to 5 and 38 conditions of stage 6, were established with earlier versions. The present version is later than all of these. Every result is therefore carried over, under these rules:
 
 - A program compares the data, the settings, the files and the statements on which the result depends with the present version.
 - Where a file on which the result depends has changed, the old and the new text were compared, and the change was judged not to affect the result. This judgement is a reading of the two texts. No test confirms it.
@@ -227,19 +227,19 @@ The comparison has to be repeated as the program develops.
 ### Stage 12: Residual and adjoint fields
 
 <!-- BEGIN stage 12 -->
-**Status: computation in progress. Proved: 0 of 68.**
+**Status: partly complete. Proved: 42 of 68.**
 
 | part | conditions | proved | held in a trial (not counted) |
 |---|---:|---:|---:|
-| adjoint fields | 42 | 0 | none recorded |
+| adjoint fields | 42 | 42 |  |
 | residual of the profile | 26 | 0 | none recorded |
 <!-- END stage 12 -->
 
 **What is verified.** For all parameters in the box, the residual of the profile is bounded, and so is the effect of replacing the profile by the second model. For each of the 48 adjoint fields there are bounds for its norm, for its defect in a dual norm (how far it is from solving the adjoint equation) and for its quadratic term.
 
-**Done.** The computations are divided into portions. About half of the portions have been computed; most of the largest ones are still to come.
+**Done.** The 42 conditions on the adjoint fields are proved. In 23 of them a computed bound is compared with a number that the program has chosen itself, namely the computed bound enlarged by about 0.1 percent. These 23 conditions hold by this choice. They do not show that the numbers are small enough for the final inequalities; this is tested in stage 14. For three of the 48 adjoint fields, several of the integrals were computed again with a second program, and no discrepancy was found. For the residual, most portions of the computation are finished.
 
-**Remaining.** The other portions, their collection, and the tests of all conditions.
+**Remaining.** The other portions for the residual, their collection, and the tests of the 26 conditions.
 
 ### Stage 13: Elimination and count of negative directions
 
