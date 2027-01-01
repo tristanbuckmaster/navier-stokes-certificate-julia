@@ -14,7 +14,7 @@
 
 date = "31 December 2026"
 conditions = 866
-proved = 328
+proved = 513
 
 [[stage]]
 id = "1 to 3"
@@ -50,7 +50,7 @@ proved = 55
 [[stage]]
 id = "6"
 name = "Coefficients of the quadratic form"
-state = "partly complete"
+state = "complete"
 [[stage.part]]
 name = "weights as they enter the form"
 conditions = 33
@@ -62,23 +62,21 @@ proved = 5
 [[stage.part]]
 name = "lower bounds for the coefficients"
 conditions = 14
-proved = 0
-trial = 14
+proved = 14
 
 [[stage]]
 id = "7"
 name = "Polynomial models on the cells and pointwise estimates"
-state = "computation in progress"
+state = "partly complete"
 [[stage.part]]
 name = "errors of the polynomial models and the constants that compensate for them"
 conditions = 32
-proved = 0
+proved = 26
 trial = 30
 [[stage.part]]
 name = "sizes of groups of Fourier modes"
 conditions = 4
-proved = 0
-trial = 4
+proved = 4
 [[stage.part]]
 name = "pointwise estimates"
 conditions = 19
@@ -88,11 +86,11 @@ trial = 8
 [[stage]]
 id = "8"
 name = "Approximation of the forcing fields and generators"
-state = "computation in progress"
+state = "partly complete"
 [[stage.part]]
 name = "approximation of the forcing fields and generators"
 conditions = 14
-proved = 0
+proved = 13
 trial = 14
 
 [[stage]]
@@ -115,16 +113,15 @@ proved = 0
 [[stage]]
 id = "10"
 name = "Row tests, symmetry plane, unresolved labels and exterior"
-state = "computation in progress"
+state = "partly complete"
 [[stage.part]]
 name = "row tests"
 conditions = 18
-proved = 0
-trial = 18
+proved = 18
 [[stage.part]]
 name = "patches at the symmetry plane"
 conditions = 28
-proved = 0
+proved = 28
 [[stage.part]]
 name = "unresolved labels on the cells"
 conditions = 17
@@ -132,7 +129,7 @@ proved = 0
 [[stage.part]]
 name = "exterior of the mesh"
 conditions = 52
-proved = 0
+proved = 52
 
 [[stage]]
 id = "11"
@@ -159,12 +156,11 @@ proved = 0
 [[stage]]
 id = "13"
 name = "Elimination and count of negative directions"
-state = "computation in progress"
+state = "partly complete"
 [[stage.part]]
 name = "structure of the elimination and base point"
 conditions = 30
-proved = 0
-trial = 29
+proved = 30
 [[stage.part]]
 name = "elimination and count"
 conditions = 33

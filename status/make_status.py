@@ -106,7 +106,7 @@ def names(ids):
             runs[-1][1] = b
         else:
             runs.append([a, b])
-    words = [str(a) if a == b else f"{a} to {b}" for a, b in runs]
+    words = [w for a, b in runs for w in ([str(a)] if a == b else [str(a), str(b)] if b == a + 1 else [f"{a} to {b}"])]
     text = words[0] if len(words) == 1 else ", ".join(words[:-1]) + " and " + words[-1]
     return text, len(runs) == 1 and runs[0][0] == runs[0][1]
 

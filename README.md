@@ -3,7 +3,7 @@
 > **Work in progress.** This repository does not yet verify the certificate, and no conclusion should be based on it.
 >
 > <!-- BEGIN summary -->
-> State of 31 December 2026: **328 of 866 conditions** (38 %) are proved on the data of the certificate. Stages 1 to 5 are complete. Stage 6 is partly complete. No condition of stages 7 to 14 is proved.
+> State of 31 December 2026: **513 of 866 conditions** (59 %) are proved on the data of the certificate. Stages 1 to 6 are complete. Stages 7, 8, 10 and 13 are partly complete. No condition of stages 9, 11, 12 and 14 is proved.
 > <!-- END summary -->
 >
 > The source code is not in the repository yet. It will be added when it is ready. Until then the repository contains only these pages, and the results reported here cannot be reproduced from it.
@@ -20,19 +20,19 @@ The verification is divided into 14 stages. Together they have to prove a fixed 
 | 1 to 3 | [Mesh, parameters and weight functions](STATUS.md#stages-1-to-3-mesh-parameters-and-weight-functions) | complete | 133 / 133 |
 | 4 | [Structure of the stored fields](STATUS.md#stage-4-structure-of-the-stored-fields) | complete | 102 / 102 |
 | 5 | [Bounds for the second model](STATUS.md#stage-5-bounds-for-the-second-model) | complete | 55 / 55 |
-| 6 | [Coefficients of the quadratic form](STATUS.md#stage-6-coefficients-of-the-quadratic-form) | partly complete | 38 / 52 |
-| 7 | [Polynomial models on the cells and pointwise estimates](STATUS.md#stage-7-polynomial-models-on-the-cells-and-pointwise-estimates) | computation in progress | 0 / 55 |
-| 8 | [Approximation of the forcing fields and generators](STATUS.md#stage-8-approximation-of-the-forcing-fields-and-generators) | computation in progress | 0 / 14 |
+| 6 | [Coefficients of the quadratic form](STATUS.md#stage-6-coefficients-of-the-quadratic-form) | complete | 52 / 52 |
+| 7 | [Polynomial models on the cells and pointwise estimates](STATUS.md#stage-7-polynomial-models-on-the-cells-and-pointwise-estimates) | partly complete | 30 / 55 |
+| 8 | [Approximation of the forcing fields and generators](STATUS.md#stage-8-approximation-of-the-forcing-fields-and-generators) | partly complete | 13 / 14 |
 | 9 | [Quadratic form of each cell](STATUS.md#stage-9-quadratic-form-of-each-cell) | implemented, not yet run | 0 / 130 |
-| 10 | [Row tests, symmetry plane, unresolved labels and exterior](STATUS.md#stage-10-row-tests-symmetry-plane-unresolved-labels-and-exterior) | computation in progress | 0 / 115 |
+| 10 | [Row tests, symmetry plane, unresolved labels and exterior](STATUS.md#stage-10-row-tests-symmetry-plane-unresolved-labels-and-exterior) | partly complete | 98 / 115 |
 | 11 | [Forcing fields and generators](STATUS.md#stage-11-forcing-fields-and-generators) | computation in progress | 0 / 45 |
 | 12 | [Residual and adjoint fields](STATUS.md#stage-12-residual-and-adjoint-fields) | computation in progress | 0 / 68 |
-| 13 | [Elimination and count of negative directions](STATUS.md#stage-13-elimination-and-count-of-negative-directions) | computation in progress | 0 / 64 |
+| 13 | [Elimination and count of negative directions](STATUS.md#stage-13-elimination-and-count-of-negative-directions) | partly complete | 30 / 64 |
 | 14 | [Final inequalities](STATUS.md#stage-14-final-inequalities) | implemented, not yet run | 0 / 33 |
-| | **all** | | **328 / 866** |
+| | **all** | | **513 / 866** |
 <!-- END stages -->
 
-- **Proved / total** counts conditions. A condition is counted as proved only if it is established for the data of the certificate by a run that counts, as defined in [STATUS.md](STATUS.md#when-a-condition-counts-as-proved). All conditions counted so far were established with earlier versions of the program and carried over. This rests in part on a comparison of the earlier with the present program text, which no test confirms ([details](STATUS.md#results-of-earlier-versions)).
+- **Proved / total** counts conditions. A condition is counted as proved only if it is established for the data of the certificate by a run that counts, as defined in [STATUS.md](STATUS.md#when-a-condition-counts-as-proved). Of the conditions counted so far, 328 were established with earlier versions of the program and carried over. This rests in part on a comparison of the earlier with the present program text, which no test confirms ([details](STATUS.md#results-of-earlier-versions)).
 - **Complete**: all conditions of the stage are proved in this sense. **Partly complete**: some are.
 - **Computation in progress**: no condition is proved yet, but trials or preparatory computations have been made on the data of the certificate.
 - **Implemented, not yet run**: the programs are written, but none of them has run on the data of the certificate. Tests used constructed data only.
