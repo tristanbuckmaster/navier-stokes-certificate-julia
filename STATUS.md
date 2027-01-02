@@ -3,7 +3,7 @@
 **Work in progress.** The verification is not finished. No conclusion about the certificate should be based on it.
 
 <!-- BEGIN summary -->
-State of 1 January 2027: **626 of 866 conditions** (72 %) are proved on the data of the certificate. Stages 1 to 6, 8 and 11 are complete. Stages 7, 10, 12 and 13 are partly complete. No condition of stages 9 and 14 is proved.
+State of 2 January 2027: **627 of 866 conditions** (72 %) are proved on the data of the certificate. Stages 1 to 6, 8, 11 and 12 are complete. Stages 7, 10 and 13 are partly complete. No condition of stages 9 and 14 is proved.
 <!-- END summary -->
 
 The numbers refer to the version of the program under development on that day. Its source code is not in this repository yet.
@@ -22,10 +22,10 @@ The numbers refer to the version of the program under development on that day. I
 | 9 | [Quadratic form of each cell](STATUS.md#stage-9-quadratic-form-of-each-cell) | implemented, not yet run | 0 / 130 |
 | 10 | [Row tests, symmetry plane, unresolved labels and exterior](STATUS.md#stage-10-row-tests-symmetry-plane-unresolved-labels-and-exterior) | partly complete | 98 / 115 |
 | 11 | [Forcing fields and generators](STATUS.md#stage-11-forcing-fields-and-generators) | complete | 45 / 45 |
-| 12 | [Residual and adjoint fields](STATUS.md#stage-12-residual-and-adjoint-fields) | partly complete | 67 / 68 |
+| 12 | [Residual and adjoint fields](STATUS.md#stage-12-residual-and-adjoint-fields) | complete | 68 / 68 |
 | 13 | [Elimination and count of negative directions](STATUS.md#stage-13-elimination-and-count-of-negative-directions) | partly complete | 30 / 64 |
 | 14 | [Final inequalities](STATUS.md#stage-14-final-inequalities) | implemented, not yet run | 0 / 33 |
-| | **all** | | **626 / 866** |
+| | **all** | | **627 / 866** |
 <!-- END stages -->
 
 The number of conditions does not measure the amount of work. The largest computations belong to stages 11 to 13.
@@ -55,7 +55,7 @@ Two remarks on the count:
 
 ## Results of earlier versions
 
-Of the 626 conditions that are counted as proved, 112 were established with versions of the program of 1 January 2027 and 186 with the version of 31 December 2026. The other 328, those of stages 1 to 5 and 38 conditions of stage 6, were established with earlier versions. The present version is later than all of these. Every result is therefore carried over, under these rules:
+Of the 627 conditions that are counted as proved, 113 were established with versions of the program of 1 January 2027 and 186 with the version of 31 December 2026. The other 328, those of stages 1 to 5 and 38 conditions of stage 6, were established with earlier versions. The present version is later than all of these. Every result is therefore carried over, under these rules:
 
 - A program compares the data, the settings, the files and the statements on which the result depends with the present version.
 - Where a file on which the result depends has changed, the old and the new text were compared, and the change was judged not to affect the result. This judgement is a reading of the two texts. No test confirms it.
@@ -227,19 +227,19 @@ The comparison has to be repeated as the program develops.
 ### Stage 12: Residual and adjoint fields
 
 <!-- BEGIN stage 12 -->
-**Status: partly complete. Proved: 67 of 68.**
+**Status: complete. Proved: 68 of 68.**
 
 | part | conditions | proved | held in a trial (not counted) |
 |---|---:|---:|---:|
 | adjoint fields | 42 | 42 |  |
-| residual of the profile | 26 | 25 | none recorded |
+| residual of the profile | 26 | 26 |  |
 <!-- END stage 12 -->
 
 **What is verified.** For all parameters in the box, the residual of the profile is bounded, and so is the effect of replacing the profile by the second model. For each of the 48 adjoint fields there are bounds for its norm, for its defect in a dual norm (how far it is from solving the adjoint equation) and for its quadratic term.
 
-**Done.** The 42 conditions on the adjoint fields are proved. In 23 of them a computed bound is compared with a number that the program has chosen itself, namely the computed bound enlarged by about 0.1 percent. These 23 conditions hold by this choice. They do not show that the numbers are small enough for the final inequalities; this is tested in stage 14. For three of the 48 adjoint fields, several of the integrals were computed again with a second program, and no discrepancy was found. Of the 26 conditions on the residual, 25 are proved. Eight of them only say that a bound is not negative, and one says that the multipliers are those of the original data. In the other sixteen the number on the right-hand side is a bound that the program has computed itself, or a sum of such bounds. These sixteen hold by construction. They show that the numbers are valid bounds, not that they are small enough for the final inequalities; this is tested in stage 14. For example, the residual is at most 6.45153 · 10⁻⁶ in the mean-square norm; the original computation states 6.4513 · 10⁻⁶.
+**Done.** The 42 conditions on the adjoint fields are proved. In 23 of them a computed bound is compared with a number that the program has chosen itself, namely the computed bound enlarged by about 0.1 percent. These 23 conditions hold by this choice. They do not show that the numbers are small enough for the final inequalities; this is tested in stage 14. For three of the 48 adjoint fields, several of the integrals were computed again with a second program, and no discrepancy was found. The 26 conditions on the residual are proved. Eight of them only say that a bound is not negative, and one says that the multipliers are those of the original data. In the other seventeen the number on the right-hand side is a bound that the program has computed itself, or a sum of such bounds. These seventeen hold by construction. They show that the numbers are valid bounds, not that they are small enough for the final inequalities; this is tested in stage 14. For example, the residual is at most 6.45153 · 10⁻⁶ in the mean-square norm; the original computation states 6.4513 · 10⁻⁶. The bound of the residual against the test functions of the cells is 9.9774 · 10⁻⁵; the original computation states 1.0094 · 10⁻⁴.
 
-**Remaining.** One condition, the bound of the residual against the test functions of the cells. Its computation is in progress.
+**Remaining.** Nothing except the confirmation for the final version.
 
 ### Stage 13: Elimination and count of negative directions
 
